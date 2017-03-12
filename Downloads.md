@@ -4,10 +4,10 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
-## 02-13-2017
+## 03-12-2017
 - Initial release
 
-Grab builds here: [:package:]()<br>
+Grab builds here: [:package:](https://github.com/zeroblade1984/android_kernel_xiaomi_msm8956/releases/download/Production1/Xiaomi-RedmiNote3-Prod-bld1.zip)<br>
 
 
 
