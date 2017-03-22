@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
+## 03-22-2017
+- Added Goodix FP sensor support
+- Added KCAL control from Savoca
+
+Grab builds here: [:package:](https://github.com/zeroblade1984/android_kernel_xiaomi_msm8956/releases/tag/Production2)<br>
+
 ## 03-12-2017
 - Initial release
 
